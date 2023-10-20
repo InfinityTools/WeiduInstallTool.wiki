@@ -21,7 +21,12 @@
 4. [Building from Source](#building-from-source)
 5. [Credits](#credits)
 
-[![Main Window and Details](images/wit-main-and-details.png "Main Window and Details")](images/wit-main-and-details.png)
+<!-- [![Main Window and Details](images/wit-main-and-details.png "Main Window and Details")](images/wit-main-and-details.png) -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wiki/InfinityTools/WeiduInstallTool/images/wit-main-and-details-dark.png"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/wiki/InfinityTools/WeiduInstallTool/images/wit-main-and-details.png"/>
+  <img src="https://raw.githubusercontent.com/wiki/InfinityTools/WeiduInstallTool/images/wit-main-and-details.png" alt="Main Window and Details"/>
+</picture>
 
 ## Overview
 
@@ -99,7 +104,7 @@ The Options menu provides the following entries:
   - If this option is enabled then a color-coded frame is shown around the output text area when a mod installation has finished. Green color indicates a successfull operation. Orange inidcates that warnings appeared during the installation process. A red frame signals that the operation could not be completed. This option is enabled by default.
 - **Warn about Mod Order Conflicts**
   - Enable this option to trigger warning dialogs if a mod is expected to be installed before other mods that have already been installed for the game. This information is provided by the mod's own Project Infinity data and may not always be accurate. It is always possible to continue mod installations despite the warning. This option is enabled by default.
-- **Dark Mode UI**
+- **Dark User Interface**
   - This option can be used to toggle between a light and a dark UI of the application on the fly. It is applied to all windows of the application. This option is disabled by default.
 - **Run Application in Single Instance Mode**
   - If this option is enabled then only one instance of the application will be open at the same time. Starting a new mod installation by double-clicking on an associated tp2 mod file will reuse the current instance of the application if available. This option reduces loading times considerably since opening new application instances are more resource-demanding than starting a mod installation in the terminal.<br/>
