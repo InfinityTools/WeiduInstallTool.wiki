@@ -21,7 +21,7 @@
 4. [Building from Source](#building-from-source)
 5. [Credits](#credits)
 
-![Main Window and Details](images/wit-main-and-details.png "Main Window and Details")
+[![Main Window and Details](images/wit-main-and-details.png "Main Window and Details")](images/wit-main-and-details.png)
 
 ## Overview
 
