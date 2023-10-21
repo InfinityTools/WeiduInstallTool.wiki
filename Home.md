@@ -7,7 +7,7 @@
 # WeiDU Install Tool
 *A graphical front end for WeiDU Mods.*
 -->
-<br/>
+<p></p>
 
 1. [Overview](#overview)
 2. [Installation](#installation)
