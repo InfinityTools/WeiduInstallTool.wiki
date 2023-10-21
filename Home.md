@@ -45,6 +45,7 @@ It is recommended to download the installer version for Windows, the PKG archive
 
 **Note:** On macOS the app has to be approved by the Gatekeeper before it can be used. Since the app is neither digitally signed nor distributed over the App Store it has to be unlocked manually. There are several websites available which describe how to install and open apps from uncertified sources.
 
+**Note 2:** It is possible that some antivirus or security tools are overly sensitive and block download or installation of the file because of problematic executables. These are false positives if you downloaded the file from the official GitHub Releases page. Most antivirus tools provide options to whitelist the problematic files or mark them as safe and allow you to continue with the process.
 
 ## Features
 
