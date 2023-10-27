@@ -118,6 +118,8 @@ The Options menu provides the following entries:
   - If this option is enabled then the system tray icon will be differently colored while a mod installation is running. This option is only available on Windows if "Single Instance Mode" is enabled. It is disabled by default.
 - **Show Log Window**
   - This option shows or hides a log window with diagnostic messages about the mod installation. The log messages can be filtered by severity, such as error, warning or info levels. It is mostly useful for troubleshooting purposes.
+- **Use Separate Folder for Mod Debug Files**
+  - This option can be used to specify a subfolder relative to the game directory where debug files of mod installations are created. By default debug files are created in the game directory.
 - **Adjust output text font size**
   - This option allows you to adjust the font size of the mod installation output.
 - **Adjust Output Buffer Size**
