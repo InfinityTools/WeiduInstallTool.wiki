@@ -123,6 +123,22 @@ The Options menu provides the following entries:
 - **Adjust Output Buffer Size**
   - This option defines the size of the internal output text buffer, in number of characters. The application preserves the total output of the mod installation process, so that it can be reconstructed if the user chooses a different character encoding or for other reasons. The option exists mostly for performance reasons, since a large buffer size can reduce the general performance of the mod operation.
 
+The **WeiDU Options** submenu provides options that can be applied to WeiDU calls when installing mods:
+- **Performance: Suppress component names in WeiDU.log**
+  - Applies the WeiDU parameter `--quick-log` to guided mod installations if enabled. This parameter instructs WeiDU not to fetch and print descriptive mod component names to the WeiDU.log which will speed up mod installations.
+- **Performance: Update WeiDU.log After Each Mod Component Installation**
+  - Applies the WeiDU parameter `--safe-exit` to guided mod installations if enabled. This parameter instructs WeiDU to update WeiDU.log after starting the installation of every mod component.
+- **Diagnostic: Print OCaml Stack Trace**
+  - Applies the WeiDU parameter `--print-backtrace` to guided mod installations if enabled. This parameter prints the OCaml stack trace to the output when reporting an exception. It is rarely of interest to end-users.
+- **Diagnostic: Print OCaml Debugging Information**
+  - Applies the WeiDU parameter `--debug-ocaml` to guided mod installations if enabled. This parameter enables random debugging information for the Ocaml source. It is rarely of interest to end-users.
+- **Diagnostic: Print Files Changed by BUT_ONLY_IF_IT_CHANGES**
+  - Applies the WeiDU parameter `--debug-boiic` to guided mod installations if enabled. This parameter prints out which files have been changed by BUT_ONLY_IF_IT_CHANGES.
+- **Diagnostic: Print Warning When Unmodified COPY_EXISTING is Performed**
+  - Applies the WeiDU parameter `--debug-change` to guided mod installations if enabled. This parameter prints a warning if a file is being COPY_EXISTED without receiving a change.
+- **Apply Custom WeiDU Options**
+  - This option allows you to specify custom parameters to be applied to guided mod installations. *Caution: Custom parameters are applied to the WeiDU call without additional safety checks.*
+
 In addition to the selectable options the application will provide an up to date WeiDU command line tool that is required to perform the actual mod installations. It will use an existing WeiDU executable if detected on the system. Otherwise, the latest version can be downloaded or chosen manually on the system.
 
 
