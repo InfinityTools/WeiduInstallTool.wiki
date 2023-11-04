@@ -225,6 +225,8 @@ Weidu Install Tool © 2023 by Argent77.
 
 **Brazilian Portuguese:** Felipe
 
+**Russian:** abalabokhin
+
 <!--
 ### Additional Contributions
 -->
